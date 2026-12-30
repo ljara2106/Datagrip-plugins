@@ -1,4 +1,4 @@
-package com.luis.sqlagent;
+package com.example.sqlagent;
 import java.util.List;
 public final class AgentWindowTest {
   public static void main(String[] args) {

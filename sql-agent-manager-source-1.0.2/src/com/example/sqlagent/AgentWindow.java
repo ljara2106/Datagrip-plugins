@@ -1,4 +1,4 @@
-package com.luis.sqlagent;
+package com.example.sqlagent;
 
 import com.intellij.database.Dbms;
 import com.intellij.database.dataSource.*;
@@ -46,7 +46,7 @@ public final class AgentWindow implements ToolWindowFactory {
         window.setIcon(getIcon());
         // Migrate existing installations once; thereafter honor the user's dock placement.
         var preferences=PropertiesComponent.getInstance(project);
-        String key="com.luis.sqlagent.rightAnchorMigrated";
+        String key="com.example.sqlagent.rightAnchorMigrated";
         if(!preferences.getBoolean(key,false)){
             ApplicationManager.getApplication().invokeLater(()->{
                 if(project.isDisposed()||window.isDisposed())return;
