@@ -1,0 +1,18 @@
+# Gradle
+.gradle/
+build/
+.kotlin/
+
+# IntelliJ Platform Gradle Plugin local caches / sandbox
+.intellijPlatform/
+
+# IDE
+.idea/
+*.iml
+out/
+
+# macOS
+.DS_Store
+
+# Local machine config
+local.properties

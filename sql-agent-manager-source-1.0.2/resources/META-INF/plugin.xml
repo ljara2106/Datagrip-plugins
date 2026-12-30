@@ -1,0 +1,13 @@
+<idea-plugin>
+  <id>com.luis.datagrip.sql-agent-manager</id>
+  <name>SQL Server Agent Manager</name>
+  <version>1.0.2</version>
+  <vendor>Local</vendor>
+  <idea-version since-build="263" until-build="263.*"/>
+  <description><![CDATA[Inspect and manage SQL Server Agent jobs on SQL Server and Amazon RDS for SQL Server using existing DataGrip connections.]]></description>
+  <depends>com.intellij.modules.platform</depends>
+  <depends>com.intellij.database</depends>
+  <extensions defaultExtensionNs="com.intellij">
+    <toolWindow id="SQL Server Agent" anchor="right" icon="AllIcons.General.History" factoryClass="com.luis.sqlagent.AgentWindow" />
+  </extensions>
+</idea-plugin>

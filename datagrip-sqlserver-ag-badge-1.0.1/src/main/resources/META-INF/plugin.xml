@@ -1,0 +1,22 @@
+<idea-plugin>
+    <id>com.example.sqlserver-ag-badge</id>
+    <name>SQL Server Availability Group Badge</name>
+    <vendor>Local</vendor>
+
+    <description><![CDATA[
+        Adds a native-looking AG indicator to Microsoft SQL Server database nodes
+        that are members of an Always On Availability Group. Membership is queried
+        in the background and cached so Database Explorer rendering remains lightweight.
+        The indicator represents AG membership, not synchronization health.
+    ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+    <depends>com.intellij.database</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <database.explorer.decoration
+            implementation="com.example.sqlserverag.AgDecorationExtension"/>
+        <postStartupActivity
+            implementation="com.example.sqlserverag.AgRefreshActivity"/>
+    </extensions>
+</idea-plugin>
